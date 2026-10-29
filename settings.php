@@ -175,6 +175,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <code>config.php</code>.
                         </p>
                     </div>
+
+                    <div class="profile-card legal-widget" style="margin-top: 12px;">
+                        <h3 style="margin-top: 0;">Terms &amp; privacy</h3>
+                        <p class="muted-note">Learn how Texas Data handles local installations and hosted deployments.</p>
+                        <div class="legal-widget-links">
+                            <a class="legal-link" href="terms.php">Terms of Use <span>&rarr;</span></a>
+                            <a class="legal-link" href="privacy.php">Privacy Policy <span>&rarr;</span></a>
+                        </div>
+                    </div>
                 </div>
             </div>
 

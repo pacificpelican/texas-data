@@ -13,6 +13,7 @@ Texas Data is a data transformation platform from [Alta Redwood](https://altared
 - Vault overview with paginated spreadsheet-style listing of all files
 - Email signup and login, with optional Google sign-in (hidden automatically unless configured)
 - Profile page with account details, upload history, AI/LLM history, and data-management controls
+- Public Terms of Use and Privacy Policy pages with local-first and hosted-deployment guidance
 - Settings page:
   - Display settings with per-user light/dark mode
   - Per-user region settings — rename the five regions and set each region's default AI Assistant query
@@ -90,4 +91,3 @@ The source text is the [Project Gutenberg edition of *Hamlet*](https://www.guten
 ## License
 
 - Texas Data code is copyright 2026 [Daniel J. McKeown](https://danieljmckeown.com) & licensed under the [ISC License](https://opensource.org/license/ISC)
-
